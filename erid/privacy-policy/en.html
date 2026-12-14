@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Erid</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      padding: 1em;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <strong>Privacy Policy</strong>
+  <p>This policy explains how Erid (the “app”) and its support service handle information. The app uses AI models to generate responses. Where responses are processed and where data is sent depend on the model you select, the tools you use, and your iCloud Sync setting.</p>
+
+  <br><strong>Information stored on your device</strong>
+  <p>To display and resume conversations and keep your settings, the app stores chat history, attached and created files, connection, model, and MCP server settings, and global and model-specific custom instructions on your device. API keys you register are stored in your device’s Keychain for authentication.</p>
+  <p>The app provider does not operate a server that receives your chats or files. The app does not include advertising or analytics that collect app usage data.</p>
+
+  <br><strong>Processing by AI models</strong>
+  <ul>
+    <li>When you select the on-device model, Apple’s on-device model generates the response on your device. Network activity associated with MCP tools and iCloud Sync is described below.</li>
+    <li>When you select a custom model, the app sends the data needed to generate a response directly to the connection you configured. This data may include your message, conversation context, custom instructions, and tool results. The app may send attachment names and, if the model reads a file, its contents. If you configured an API key for the connection, the app sends the authentication credentials to that connection.</li>
+  </ul>
+
+  <br><strong>Data sent to MCP servers</strong>
+  <p>The app communicates directly with the MCP server you configured when fetching its tool list or when a model calls an enabled tool in a chat. When running a tool, the app sends the tool arguments, which may include conversation or file contents, and any required authentication credentials. Calling an MCP tool causes this communication even when you select the on-device model. Tool results are passed to the selected model to generate a response.</p>
+  <p>How logs, use for training, sharing with third parties, and deletion are handled at your configured connections and MCP servers depends on their operators’ policies. Review the recipient’s data practices before use. If you specify an HTTP URL, the app does not encrypt that connection with HTTPS.</p>
+
+  <br><strong>iCloud Sync</strong>
+  <p>iCloud Sync is off by default. When it is enabled, chat history, files, connection, model, and MCP server settings, and custom instructions are among the data synced through Apple’s iCloud across devices signed in to the same Apple Account. API keys are synced through iCloud Keychain. See <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> for how Apple handles information.</p>
+
+  <br><strong>Data retention and deletion</strong>
+  <ul>
+    <li>You can delete saved chats from Chat History. To delete data in bulk, select “Delete Data” under “Data Management” in Settings. “Delete Data on This Device” removes the applicable data from your device. If you have previously enabled iCloud Sync on this device, you can also select “Delete Data on This Device and in iCloud.”</li>
+    <li>Turning off iCloud Sync stops syncing from that device. Existing data remains on the device and in iCloud. To prevent data from other devices from syncing back, select “Delete Data on This Device” on those devices before deleting the iCloud data.</li>
+    <li>To stop future data transfers from chats to a configured connection or MCP server, stop using the associated model or disable the associated MCP tool. To request deletion of data already sent, contact the operator of the recipient service.</li>
+  </ul>
+
+  <br><strong>Support and website</strong>
+  <p>When you contact support, the information you provide, such as your name, email address, device type, OS version, and message, is used to respond, investigate issues, and check the status of your request. We keep it for as long as needed for those purposes. The contact form uses Google Forms, and the information you submit is sent to Google. The website is hosted on GitHub Pages, and GitHub logs visitors’ IP addresses for security purposes. See <a href="https://policies.google.com/privacy?hl=en">Google’s Privacy Policy</a> and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages’ explanation of data collection</a>.</p>
+  <p>For questions about this policy or requests to access, correct, or delete support information held by the app provider, contact <a href="mailto:support@sputnik-apps.com">support@sputnik-apps.com</a>.</p>
+
+  <br><strong>Changes to this policy</strong>
+  <p>When we change this policy, we will post the revised policy on this page and update the date below.</p>
+  <p>Last updated December 14, 2026</p>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 - Erid</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      padding: 1em;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <strong>隐私政策</strong>
+  <p>本政策说明 Erid（以下简称“本应用”）及其支持服务如何处理信息。本应用使用 AI 模型生成回复。回复在哪里处理、数据发送到哪里，取决于您选择的模型、使用的工具和 iCloud 同步设置。</p>
+
+  <br><strong>存储在设备上的信息</strong>
+  <p>为显示和继续对话并保留设置，本应用会在设备上存储聊天记录、附件和已创建的文件、连接、模型及 MCP 服务器的设置，以及全局指令和各模型的指令。您添加的 API 密钥存储在设备的钥匙串中，用于身份验证。</p>
+  <p>应用提供方没有运营用于接收您的聊天或文件的服务器。本应用未集成广告投放功能，也未集成用于收集应用使用数据的分析功能。</p>
+
+  <br><strong>AI 模型如何处理信息</strong>
+  <ul>
+    <li>选择端侧模型时，Apple 的端侧模型会在设备上生成回复。有关 MCP 工具和 iCloud 同步产生的通信，请参阅下文。</li>
+    <li>选择自定义模型时，本应用会将生成回复所需的数据直接发送至您配置的连接地址，包括您输入的消息、对话上下文、自定义指令和工具运行结果等。附件名称可能会被发送。如果模型读取文件，文件内容也可能会被发送。如果您为该连接配置了用于验证身份的 API 密钥，本应用会向该连接地址发送身份验证信息。</li>
+  </ul>
+
+  <br><strong>发送至 MCP 服务器的信息</strong>
+  <p>从已添加的 MCP 服务器获取工具列表，或模型在聊天中调用已启用的工具时，本应用会与您配置的 MCP 服务器直接通信。执行工具时，本应用会发送工具参数和所需的身份验证信息。工具参数可能包括对话或文件内容。即使选择了端侧模型，调用 MCP 工具也会产生此类通信。工具运行结果会提供给所选模型，以生成回复。</p>
+  <p>您配置的连接和 MCP 服务器如何保存日志、将数据用于训练、向第三方提供数据以及删除数据，取决于各运营方的政策。请在使用前查看接收方的数据处理方式。如果您指定的是 HTTP URL，本应用不会使用 HTTPS 加密该连接。</p>
+
+  <br><strong>iCloud 同步</strong>
+  <p>iCloud 同步默认关闭。开启后，聊天记录、文件、连接、模型及 MCP 服务器的设置、自定义指令等数据会通过 Apple 的 iCloud 在登录同一个 Apple 账户的设备之间同步。API 密钥通过 iCloud 钥匙串同步。有关 Apple 如何处理信息，请参阅 <a href="https://www.apple.com.cn/legal/privacy/">Apple 隐私政策</a>。</p>
+
+  <br><strong>保留期限与删除</strong>
+  <ul>
+    <li>您可以在“聊天记录”中删除已保存的聊天。要批量删除数据，请在设置的“数据管理”中选择“删除数据”。选择“删除此设备上的数据”可删除设备上的相关数据。如果曾在此设备上开启 iCloud 同步，您还可以选择“删除此设备和 iCloud 中的数据”。</li>
+    <li>关闭 iCloud 同步后，此设备会停止同步，已存储的数据仍保留在设备和 iCloud 中。为防止其他设备上的数据再次同步，请先在其他设备上选择“删除此设备上的数据”，再删除 iCloud 中的数据。</li>
+    <li>要停止今后从聊天向已添加的连接地址或 MCP 服务器发送数据，请停止使用相应的模型或停用相应的 MCP 工具。如需删除已发送的数据，请联系接收服务的运营方。</li>
+  </ul>
+
+  <br><strong>支持与网站</strong>
+  <p>如果您联系支持服务，我们会使用您提供的信息（例如姓名、电子邮件地址、设备类型、操作系统版本和咨询内容）来回复、调查问题及跟踪处理进度，并在这些用途所需的期间内保留这些信息。网站上的联系表单使用 Google 表单，您提交的信息将发送给 Google。网站由 GitHub Pages 托管，GitHub 会出于安全目的记录访问者的 IP 地址。详情请参阅 <a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私权政策</a>和 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 关于数据收集的说明</a>。</p>
+  <p>如对本政策有疑问，或希望查阅、更正或删除应用提供方持有的咨询信息，请联系 <a href="mailto:support@sputnik-apps.com">support@sputnik-apps.com</a>。</p>
+
+  <br><strong>本政策的变更</strong>
+  <p>本政策如有变更，我们将在此页面发布修订后的版本，并更新下方日期。</p>
+  <p>最后更新于 2026 年 12 月 14 日</p>
+</body>
+
+</html>
