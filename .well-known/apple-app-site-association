@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7A4SW8L4U6.com.sputnik-apps.Erid"],
+        "components": [
+          { "/": "/erid/share" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "7A4SW8L4U6.com.sputnik-apps.Erid"
+    ]
+  }
+}
